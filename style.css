@@ -1,0 +1,145 @@
+/* -------- FUNDO ANIMADO -------- */
+body {
+  margin: 0;
+    padding: 0;
+      font-family: "Segoe UI", sans-serif;
+        color: #fff;
+          display: flex;
+            flex-direction: column;
+              height: 100vh;
+                background: linear-gradient(-45deg, #0f0f0f, #1a1a40, #111111, #2a003f);
+                  background-size: 400% 400%;
+                    animation: gradient 12s ease infinite;
+                    }
+
+                    @keyframes gradient {
+                      0% { background-position: 0% 50%; }
+                        50% { background-position: 100% 50%; }
+                          100% { background-position: 0% 50%; }
+                          }
+
+                          /* -------- MENU -------- */
+                          header {
+                            display: flex;
+                              justify-content: space-between;
+                                align-items: center;
+                                  background: rgba(0,0,0,0.6);
+                                    padding: 12px 20px;
+                                      border-bottom: 1px solid #333;
+                                        position: sticky;
+                                          top: 0;
+                                            z-index: 10;
+                                              backdrop-filter: blur(5px);
+                                              }
+
+                                              .logo {
+                                                font-size: 20px;
+                                                  font-weight: bold;
+                                                  }
+
+                                                  .nav {
+                                                    display: flex;
+                                                      gap: 15px;
+                                                      }
+
+                                                      .nav a {
+                                                        color: #fff;
+                                                          text-decoration: none;
+                                                            padding: 8px 12px;
+                                                              border-radius: 6px;
+                                                                transition: background 0.3s;
+                                                                }
+
+                                                                .nav a:hover {
+                                                                  background: rgba(255,255,255,0.1);
+                                                                  }
+
+                                                                  .menu-toggle {
+                                                                    display: none;
+                                                                      background: none;
+                                                                        border: none;
+                                                                          color: #fff;
+                                                                            font-size: 24px;
+                                                                              cursor: pointer;
+                                                                              }
+
+                                                                              /* -------- PRINCIPAL -------- */
+                                                                              .main-container {
+                                                                                flex-grow: 1;
+                                                                                  display: flex;
+                                                                                    flex-direction: column;
+                                                                                      justify-content: center;
+                                                                                        align-items: center;
+                                                                                          text-align: center;
+                                                                                          }
+
+                                                                                          h1 {
+                                                                                            font-size: 28px;
+                                                                                              margin-bottom: 20px;
+                                                                                                text-shadow: 0 2px 6px rgba(0,0,0,0.6);
+                                                                                                }
+
+                                                                                                /* Caixa de busca */
+                                                                                                .search-box {
+                                                                                                  display: flex;
+                                                                                                    gap: 10px;
+                                                                                                      width: 100%;
+                                                                                                        max-width: 500px;
+                                                                                                          padding: 10px;
+                                                                                                            background: rgba(0,0,0,0.6);
+                                                                                                              border-radius: 30px;
+                                                                                                                backdrop-filter: blur(5px);
+                                                                                                                }
+
+                                                                                                                .search-box input {
+                                                                                                                  flex-grow: 1;
+                                                                                                                    padding: 12px 15px;
+                                                                                                                      font-size: 16px;
+                                                                                                                        border: none;
+                                                                                                                          border-radius: 20px;
+                                                                                                                            outline: none;
+                                                                                                                              background: #222;
+                                                                                                                                color: #fff;
+                                                                                                                                  box-shadow: inset 0 2px 6px rgba(0,0,0,0.5);
+                                                                                                                                  }
+
+                                                                                                                                  /* Botões arredondados */
+                                                                                                                                  .round-btn {
+                                                                                                                                    width: 45px;
+                                                                                                                                      height: 45px;
+                                                                                                                                        border-radius: 50%;
+                                                                                                                                          border: none;
+                                                                                                                                            background: #333;
+                                                                                                                                              color: #fff;
+                                                                                                                                                font-size: 20px;
+                                                                                                                                                  cursor: pointer;
+                                                                                                                                                    transition: 0.3s;
+                                                                                                                                                      box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+                                                                                                                                                      }
+
+                                                                                                                                                      .round-btn:hover {
+                                                                                                                                                        background: #555;
+                                                                                                                                                        }
+
+                                                                                                                                                        /* -------- RESPONSIVO -------- */
+                                                                                                                                                        @media (max-width: 768px) {
+                                                                                                                                                          .nav {
+                                                                                                                                                              display: none;
+                                                                                                                                                                  flex-direction: column;
+                                                                                                                                                                      background: rgba(0,0,0,0.9);
+                                                                                                                                                                          position: absolute;
+                                                                                                                                                                              top: 55px;
+                                                                                                                                                                                  right: 15px;
+                                                                                                                                                                                      width: 200px;
+                                                                                                                                                                                          padding: 10px;
+                                                                                                                                                                                              border-radius: 8px;
+                                                                                                                                                                                                }
+
+                                                                                                                                                                                                  .nav.active {
+                                                                                                                                                                                                      display: flex;
+                                                                                                                                                                                                        }
+
+                                                                                                                                                                                                          .menu-toggle {
+                                                                                                                                                                                                              display: block;
+                                                                                                                                                                                                                }
+                                                                                                                                                                                                                }
